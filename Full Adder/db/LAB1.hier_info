@@ -1,0 +1,14 @@
+|bloquefulladder
+COUT <= inst4.DB_MAX_OUTPUT_PORT_TYPE
+A => inst4.IN0
+A => inst1.IN1
+A => inst2.IN1
+B => inst3.IN0
+B => inst1.IN0
+B => inst.IN0
+CIN => inst3.IN1
+CIN => inst2.IN0
+CIN => inst.IN1
+S <= inst5.DB_MAX_OUTPUT_PORT_TYPE
+
+

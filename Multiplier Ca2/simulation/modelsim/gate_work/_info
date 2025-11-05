@@ -1,0 +1,60 @@
+m255
+K3
+13
+cModel Technology
+Z0 dC:\altera\caca\Multiplier Ca2\simulation\modelsim
+vmultiplierschem
+INGGINLW0JJ?7<9dmh<R4f0
+VXZ<2HOC9dELmDMLkZPcXV3
+Z1 dC:\altera\caca\Multiplier Ca2\simulation\modelsim
+w1761594409
+8multiplier.vo
+Fmultiplier.vo
+L0 31
+Z2 OV;L;10.1d;51
+r1
+31
+o-vlog01compat -work work -O0
+!i10b 1
+!s100 3`a_U3ezWGNE`zTn6LX_P0
+!s85 0
+!s108 1761594429.776000
+!s107 multiplier.vo|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+.|multiplier.vo|
+!s101 -O0
+!s92 -vlog01compat -work work +incdir+. -O0
+Emultipliertestbench
+Z3 w1761594375
+Z4 DPx3 std 6 textio 0 22 5>J:;AW>W0[[dW0I6EN1Q0
+Z5 DPx4 ieee 14 std_logic_1164 0 22 5=aWaoGZSMWIcH0i^f`XF1
+R1
+Z6 8C:/altera/caca/Multiplier Ca2/multipliertestbench.vhd
+Z7 FC:/altera/caca/Multiplier Ca2/multipliertestbench.vhd
+l0
+L5
+V3Hjz;WI=HTF`ggm2FoQC?0
+!s100 KE7Q`[GoHekVfj?zZkbfX0
+Z8 OV;C;10.1d;51
+31
+!i10b 1
+Z9 !s108 1761594429.891000
+Z10 !s90 -reportprogress|300|-93|-work|work|C:/altera/caca/Multiplier Ca2/multipliertestbench.vhd|
+Z11 !s107 C:/altera/caca/Multiplier Ca2/multipliertestbench.vhd|
+Z12 o-93 -work work -O0
+Z13 tExplicit 1
+Abehavior
+R4
+R5
+DEx4 work 19 multipliertestbench 0 22 3Hjz;WI=HTF`ggm2FoQC?0
+l45
+L8
+Vdo^S0UlVAJNT^E=HQm6f30
+!s100 Y288gIMih6aPB[=03lzoD0
+R8
+31
+!i10b 1
+R9
+R10
+R11
+R12
+R13

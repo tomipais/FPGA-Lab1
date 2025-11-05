@@ -1,0 +1,110 @@
+m255
+K3
+13
+cModel Technology
+Z0 dC:\altera\caca\Multiplier\simulation\modelsim
+Elab1top
+Z1 w1760986555
+Z2 DPx3 std 6 textio 0 22 5>J:;AW>W0[[dW0I6EN1Q0
+Z3 DPx4 ieee 14 std_logic_1164 0 22 5=aWaoGZSMWIcH0i^f`XF1
+Z4 dC:\altera\caca\Multiplier\simulation\modelsim
+Z5 8C:/altera/caca/Full Adder/LAB1top.vhd
+Z6 FC:/altera/caca/Full Adder/LAB1top.vhd
+l0
+L4
+V3Mi46MEmKb2lQEg>9zS951
+Z7 OV;C;10.1d;51
+31
+Z8 !s108 1761230716.936000
+Z9 !s90 -reportprogress|300|-93|-work|work|C:/altera/caca/Full Adder/LAB1top.vhd|
+Z10 !s107 C:/altera/caca/Full Adder/LAB1top.vhd|
+Z11 o-93 -work work -O0
+Z12 tExplicit 1
+!s100 So5Mk3mXUIU1hm8GK6^W02
+!i10b 1
+Afulladder
+R2
+R3
+DEx4 work 7 lab1top 0 22 3Mi46MEmKb2lQEg>9zS951
+l16
+L11
+V4aDo74Pd8zPTY7UAW1iSO2
+R7
+31
+R8
+R9
+R10
+R11
+R12
+!s100 98M;GY`MU1?kil5A4876e0
+!i10b 1
+Emultiplier
+Z13 w1761229613
+R2
+R3
+R4
+Z14 8C:/altera/caca/Multiplier/multiplier.vhd
+Z15 FC:/altera/caca/Multiplier/multiplier.vhd
+l0
+L24
+V>9Y55a<Ed0<RE58714NmK2
+R7
+31
+Z16 !s108 1761230717.029000
+Z17 !s90 -reportprogress|300|-93|-work|work|C:/altera/caca/Multiplier/multiplier.vhd|
+Z18 !s107 C:/altera/caca/Multiplier/multiplier.vhd|
+R11
+R12
+!s100 GaNiB0nbGPmP<jjn_e@`b2
+!i10b 1
+Abdf_type
+R2
+R3
+DEx4 work 10 multiplier 0 22 >9Y55a<Ed0<RE58714NmK2
+l57
+L38
+VcKeb59mjb]29Ab;I2KgG<2
+R7
+31
+R16
+R17
+R18
+R11
+R12
+!s100 ;THH48ZSmga93CJQ@GA;R3
+!i10b 1
+Emultipliertestbench
+Z19 w1761230563
+R2
+R3
+R4
+Z20 8C:/altera/caca/Multiplier/multipliertestbench.vhd
+Z21 FC:/altera/caca/Multiplier/multipliertestbench.vhd
+l0
+L5
+V3Hjz;WI=HTF`ggm2FoQC?0
+!s100 edbODZBjZP@F7``K;?RSE0
+R7
+31
+!i10b 1
+Z22 !s108 1761230717.109000
+Z23 !s90 -reportprogress|300|-93|-work|work|C:/altera/caca/Multiplier/multipliertestbench.vhd|
+Z24 !s107 C:/altera/caca/Multiplier/multipliertestbench.vhd|
+R11
+R12
+Abehavior
+R2
+R3
+DEx4 work 19 multipliertestbench 0 22 3Hjz;WI=HTF`ggm2FoQC?0
+l34
+L8
+V3kS:k0Fi=YJa<DLE]]S5V0
+!s100 =SIaLMI[<K6GnRkC[GE>53
+R7
+31
+!i10b 1
+R22
+R23
+R24
+R11
+R12

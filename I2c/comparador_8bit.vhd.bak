@@ -1,0 +1,19 @@
+LIBRARY ieee;
+USE ieee.std_logic_1164.ALL;
+
+ENTITY comparador_8bit IS
+    PORT (
+        reg_A : IN STD_LOGIC_VECTOR(7 DOWNTO 0); -- Primer registro de 8 bits
+        reg_B : IN STD_LOGIC_VECTOR(7 DOWNTO 0); -- Segundo registro de 8 bits
+        
+        soy   : OUT STD_LOGIC                    -- Salida '1' si reg_A = reg_B
+    );
+END comparador_8bit;
+
+ARCHITECTURE behavior OF comparador_8bit IS 
+    
+BEGIN
+    
+    soy <= '1' WHEN reg_A = reg_B ELSE '0';
+
+END ARCHITECTURE behavior;

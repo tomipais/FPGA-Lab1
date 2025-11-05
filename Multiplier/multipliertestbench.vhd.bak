@@ -1,0 +1,23 @@
+library IEEE;
+
+use ieee.std_logic_1164.ALL;
+
+entity multipliertestbench is
+end multipliertestbench;
+
+architecture behavior of multipliertestbench is
+
+	component multiplier -- declaracion de componente
+		port(
+				a0t: std_logic;
+				a1t: std_logic;
+				b0t: std_logic;
+				b1t: std_logic;
+				r0t: std_logic;
+				r1t: std_logic;
+				r2t: std_logic;
+				r3t: std_logic
+				);
+	end component;
+	
+	signal

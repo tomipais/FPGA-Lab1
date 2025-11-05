@@ -1,0 +1,73 @@
+# Reading C:/altera/13.0sp1/modelsim_ase/tcl/vsim/pref.tcl 
+# do multiplier_run_msim_rtl_vhdl.do 
+# if {[file exists rtl_work]} {
+# 	vdel -lib rtl_work -all
+# }
+# vlib rtl_work
+# vmap work rtl_work
+# Copying C:\altera\13.0sp1\modelsim_ase\win32aloem/../modelsim.ini to modelsim.ini
+# Modifying modelsim.ini
+# ** Warning: Copied C:\altera\13.0sp1\modelsim_ase\win32aloem/../modelsim.ini to modelsim.ini.
+#          Updated modelsim.ini.
+# 
+# vcom -93 -work work {C:/altera/caca/Full Adder/LAB1top.vhd}
+# Model Technology ModelSim ALTERA vcom 10.1d Compiler 2012.11 Nov  2 2012
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Compiling entity LAB1top
+# -- Compiling architecture fulladder of LAB1top
+# vcom -93 -work work {C:/altera/caca/Multiplier/multiplier.vhd}
+# Model Technology ModelSim ALTERA vcom 10.1d Compiler 2012.11 Nov  2 2012
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Compiling entity multiplier
+# -- Compiling architecture bdf_type of multiplier
+# 
+# vcom -93 -work work {C:/altera/caca/Multiplier/multipliertestbench.vhd}
+# Model Technology ModelSim ALTERA vcom 10.1d Compiler 2012.11 Nov  2 2012
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Compiling entity multipliertestbench
+# -- Compiling architecture behavior of multipliertestbench
+# ** Warning: [4] C:/altera/caca/Multiplier/multipliertestbench.vhd(49): (vcom-1207) An abstract literal and an identifier must have a separator between them.
+# ** Warning: [4] C:/altera/caca/Multiplier/multipliertestbench.vhd(50): (vcom-1207) An abstract literal and an identifier must have a separator between them.
+# ** Warning: [4] C:/altera/caca/Multiplier/multipliertestbench.vhd(51): (vcom-1207) An abstract literal and an identifier must have a separator between them.
+# ** Warning: [4] C:/altera/caca/Multiplier/multipliertestbench.vhd(52): (vcom-1207) An abstract literal and an identifier must have a separator between them.
+# ** Warning: [4] C:/altera/caca/Multiplier/multipliertestbench.vhd(53): (vcom-1207) An abstract literal and an identifier must have a separator between them.
+# ** Warning: [4] C:/altera/caca/Multiplier/multipliertestbench.vhd(54): (vcom-1207) An abstract literal and an identifier must have a separator between them.
+# ** Warning: [4] C:/altera/caca/Multiplier/multipliertestbench.vhd(55): (vcom-1207) An abstract literal and an identifier must have a separator between them.
+# ** Warning: [4] C:/altera/caca/Multiplier/multipliertestbench.vhd(56): (vcom-1207) An abstract literal and an identifier must have a separator between them.
+# ** Warning: [4] C:/altera/caca/Multiplier/multipliertestbench.vhd(57): (vcom-1207) An abstract literal and an identifier must have a separator between them.
+# ** Warning: [4] C:/altera/caca/Multiplier/multipliertestbench.vhd(58): (vcom-1207) An abstract literal and an identifier must have a separator between them.
+# ** Warning: [4] C:/altera/caca/Multiplier/multipliertestbench.vhd(59): (vcom-1207) An abstract literal and an identifier must have a separator between them.
+# ** Warning: [4] C:/altera/caca/Multiplier/multipliertestbench.vhd(60): (vcom-1207) An abstract literal and an identifier must have a separator between them.
+# ** Warning: [4] C:/altera/caca/Multiplier/multipliertestbench.vhd(61): (vcom-1207) An abstract literal and an identifier must have a separator between them.
+# ** Warning: [4] C:/altera/caca/Multiplier/multipliertestbench.vhd(62): (vcom-1207) An abstract literal and an identifier must have a separator between them.
+# ** Warning: [4] C:/altera/caca/Multiplier/multipliertestbench.vhd(63): (vcom-1207) An abstract literal and an identifier must have a separator between them.
+# ** Warning: [4] C:/altera/caca/Multiplier/multipliertestbench.vhd(64): (vcom-1207) An abstract literal and an identifier must have a separator between them.
+# 
+# vsim -t 1ps -L altera -L lpm -L sgate -L altera_mf -L altera_lnsim -L cycloneiii -L rtl_work -L work -voptargs="+acc"  multipliertestbench
+# vsim -L altera -L lpm -L sgate -L altera_mf -L altera_lnsim -L cycloneiii -L rtl_work -L work -voptargs=\"+acc\" -t 1ps multipliertestbench 
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading work.multipliertestbench(behavior)
+# Loading work.multiplier(bdf_type)
+# Loading work.lab1top(fulladder)
+# ** Failure: (vsim-3808) Incompatible modes for port "r0".
+#    Time: 0 ps  Iteration: 0  Instance: /multipliertestbench/uut File: C:/altera/caca/Multiplier/multipliertestbench.vhd Line: 41
+# ** Failure: (vsim-3808) Incompatible modes for port "r1".
+#    Time: 0 ps  Iteration: 0  Instance: /multipliertestbench/uut File: C:/altera/caca/Multiplier/multipliertestbench.vhd Line: 42
+# ** Failure: (vsim-3808) Incompatible modes for port "r2".
+#    Time: 0 ps  Iteration: 0  Instance: /multipliertestbench/uut File: C:/altera/caca/Multiplier/multipliertestbench.vhd Line: 43
+# ** Failure: (vsim-3808) Incompatible modes for port "r3".
+#    Time: 0 ps  Iteration: 0  Instance: /multipliertestbench/uut File: C:/altera/caca/Multiplier/multipliertestbench.vhd Line: 44
+# Fatal error at C:/altera/caca/Multiplier/multipliertestbench.vhd line 44
+#  while elaborating region: /multipliertestbench
+# Error loading design
+# Error: Error loading design 
+#        Pausing macro execution 
+# MACRO ./multiplier_run_msim_rtl_vhdl.do PAUSED at line 13

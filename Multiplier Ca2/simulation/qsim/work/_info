@@ -1,0 +1,157 @@
+m255
+K3
+13
+cModel Technology
+Z0 dC:\altera\caca\Multiplier\simulation\qsim
+vmultiplier
+Z1 Iki<@m@TAfS_94i7MFBK;42
+Z2 V7>UbE^^7ifP<;9RJ32h9]0
+Z3 dC:\altera\caca\Multiplier Ca2\simulation\qsim
+Z4 w1761236528
+Z5 8multiplier.vo
+Z6 Fmultiplier.vo
+L0 31
+Z7 OV;L;10.1d;51
+r1
+31
+Z8 !s90 -work|work|multiplier.vo|
+Z9 o-work work -O0
+Z10 !s100 YaaQDcc:F=:dLhMWhfUQG2
+Z11 !s108 1761236528.944000
+Z12 !s107 multiplier.vo|
+!i10b 1
+!s85 0
+!s101 -O0
+vmultiplier_vlg_check_tst
+Z13 !s100 LJlJSOj3D6=eFR@[84jJ@2
+Z14 I]^o@<Ff`N?TW>?LbSgDHB3
+Z15 VM5T7EG_MFG>LY0ii:SIe31
+R3
+Z16 w1761236527
+Z17 8multiplier.vt
+Z18 Fmultiplier.vt
+L0 63
+R7
+r1
+31
+Z19 !s108 1761236529.020000
+Z20 !s107 multiplier.vt|
+Z21 !s90 -work|work|multiplier.vt|
+R9
+!i10b 1
+!s85 0
+!s101 -O0
+vmultiplier_vlg_sample_tst
+Z22 !s100 bJ^:@b2f33jJb2RZjT^1b3
+Z23 IMP1Fk<UTmESb4Z8cR4FF52
+Z24 V[850fJnSTW133eTK8=]B31
+R3
+R16
+R17
+R18
+L0 29
+R7
+r1
+31
+R19
+R20
+R21
+R9
+!i10b 1
+!s85 0
+!s101 -O0
+vmultiplier_vlg_vec_tst
+Z25 !s100 fa9^0K<]U?zhc>F1XEAl91
+Z26 Iaa5g>CM]WIKoaYzokf<Cl0
+Z27 V2;[nQAL>5:S>7m<1n;=d31
+R3
+R16
+R17
+R18
+Z28 L0 239
+R7
+r1
+31
+R19
+R20
+R21
+R9
+!i10b 1
+!s85 0
+!s101 -O0
+vmultiplierschem
+Z29 IiEk3ALPlh3n`2UCCLOa4L3
+Z30 Ve^U35;U:<h?F?1l4ZM@l>3
+R3
+Z31 w1761593754
+R5
+R6
+L0 31
+R7
+r1
+31
+R8
+R9
+!i10b 1
+Z32 !s100 ih`KC6_YL]AgPmFVd8:[X1
+!s85 0
+Z33 !s108 1761593755.159000
+R12
+!s101 -O0
+vmultiplierschem_vlg_check_tst
+!i10b 1
+Z34 !s100 [Mo6llBljnTHiORm`gXEC1
+Z35 If6LH9KmaR988^4=m=O;FT3
+Z36 V8m80^bmED5=_I8`S<8h_S1
+R3
+Z37 w1761593753
+R17
+R18
+L0 65
+R7
+r1
+!s85 0
+31
+Z38 !s108 1761593755.248000
+Z39 !s107 multiplier.vt|
+R21
+!s101 -O0
+R9
+vmultiplierschem_vlg_sample_tst
+!i10b 1
+Z40 !s100 O[bla`[93VG1oX5W[>JCX2
+Z41 IK>o?5cRbzgbeH4LXLi0PM0
+Z42 V^^e?;1FGJ5CQV^?bEN5aj0
+R3
+R37
+R17
+R18
+L0 29
+R7
+r1
+!s85 0
+31
+R38
+R39
+R21
+!s101 -O0
+R9
+vmultiplierschem_vlg_vec_tst
+!i10b 1
+Z43 !s100 m?F:IDW0[9k66W:g>Ph>D3
+Z44 IZOzj?L;k==Q6e_aed`HO[3
+Z45 VFGAAVLOTZNGF4]_TQ2nYT1
+R3
+R37
+R17
+R18
+Z46 L0 256
+R7
+r1
+!s85 0
+31
+R38
+R39
+R21
+!s101 -O0
+R9

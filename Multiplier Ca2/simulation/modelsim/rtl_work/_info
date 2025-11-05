@@ -1,0 +1,110 @@
+m255
+K3
+13
+cModel Technology
+Z0 dC:\altera\caca\Multiplier Ca2\simulation\modelsim
+Elab1top
+Z1 w1760986555
+Z2 DPx3 std 6 textio 0 22 5>J:;AW>W0[[dW0I6EN1Q0
+Z3 DPx4 ieee 14 std_logic_1164 0 22 5=aWaoGZSMWIcH0i^f`XF1
+Z4 dC:\altera\caca\Multiplier Ca2\simulation\modelsim
+Z5 8C:/altera/caca/Full Adder/LAB1top.vhd
+Z6 FC:/altera/caca/Full Adder/LAB1top.vhd
+l0
+L4
+Va9>^Vznj`cf<5<;cT^kQg3
+Z7 OV;C;10.1d;51
+33
+Z8 !s108 1761594495.054000
+Z9 !s90 -reportprogress|300|-2008|-work|work|C:/altera/caca/Full Adder/LAB1top.vhd|
+Z10 !s107 C:/altera/caca/Full Adder/LAB1top.vhd|
+Z11 o-2008 -work work -O0
+Z12 tExplicit 1
+!s100 So5Mk3mXUIU1hm8GK6^W02
+!i10b 1
+Afulladder
+R2
+R3
+DEx4 work 7 lab1top 0 22 a9>^Vznj`cf<5<;cT^kQg3
+l16
+L11
+VGlhL@6cPSI6]]go9N>FLL0
+R7
+33
+R8
+R9
+R10
+R11
+R12
+!s100 98M;GY`MU1?kil5A4876e0
+!i10b 1
+Emultiplierschem
+Z13 w1761593900
+R2
+R3
+R4
+Z14 8C:/altera/caca/Multiplier Ca2/multiplierschem.vhd
+Z15 FC:/altera/caca/Multiplier Ca2/multiplierschem.vhd
+l0
+L24
+V?Z[H<YW[9<l=:MDSMPfnK2
+R7
+33
+Z16 !s108 1761594494.955000
+Z17 !s90 -reportprogress|300|-2008|-work|work|C:/altera/caca/Multiplier Ca2/multiplierschem.vhd|
+Z18 !s107 C:/altera/caca/Multiplier Ca2/multiplierschem.vhd|
+R11
+R12
+!s100 ajnnIGk=gO]2h`5]A4_aY3
+!i10b 1
+Abdf_type
+R2
+R3
+DEx4 work 15 multiplierschem 0 22 ?Z[H<YW[9<l=:MDSMPfnK2
+l97
+L43
+V:g27@dkfa:6PM=RQMf?eI0
+R7
+33
+R16
+R17
+R18
+R11
+R12
+!s100 l>m2_7ike_6j@VD`>ecz^0
+!i10b 1
+Emultipliertestbench
+Z19 w1761594375
+R2
+R3
+R4
+Z20 8C:/altera/caca/Multiplier Ca2/multipliertestbench.vhd
+Z21 FC:/altera/caca/Multiplier Ca2/multipliertestbench.vhd
+l0
+L5
+V1PoS_29`MHV4BN9>Ib]]W3
+!s100 KE7Q`[GoHekVfj?zZkbfX0
+R7
+33
+!i10b 1
+Z22 !s108 1761594495.158000
+Z23 !s90 -reportprogress|300|-2008|-work|work|C:/altera/caca/Multiplier Ca2/multipliertestbench.vhd|
+Z24 !s107 C:/altera/caca/Multiplier Ca2/multipliertestbench.vhd|
+R11
+R12
+Abehavior
+R2
+R3
+DEx4 work 19 multipliertestbench 0 22 1PoS_29`MHV4BN9>Ib]]W3
+l45
+L8
+VnhTKf_a9]fO>mh?UJCeIc2
+!s100 Y288gIMih6aPB[=03lzoD0
+R7
+33
+!i10b 1
+R22
+R23
+R24
+R11
+R12

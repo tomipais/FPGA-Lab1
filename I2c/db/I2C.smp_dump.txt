@@ -1,0 +1,8 @@
+
+State Machine - |I2C|fstate
+Name fstate.oscioso fstate.Gdir fstate.Gdato fstate.ACK fstate.RW 
+fstate.RW 0 0 0 0 0 
+fstate.ACK 0 0 0 1 1 
+fstate.Gdato 0 0 1 0 1 
+fstate.Gdir 0 1 0 0 1 
+fstate.oscioso 1 0 0 0 1 

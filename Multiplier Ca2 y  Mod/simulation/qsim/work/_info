@@ -1,0 +1,85 @@
+m255
+K3
+13
+cModel Technology
+Z0 dC:\altera\caca\Multiplier Ca2 y  Mod\simulation\qsim
+vmultiplierCa2
+Z1 IiVaCk1X`LijZ;z3Qc3^^o2
+Z2 VzmCeTeA71i_oSCoLTlnmR2
+Z3 dC:\altera\caca\Multiplier Ca2 y  Mod\simulation\qsim
+Z4 w1761779123
+Z5 8MultiplierCa2Mod.vo
+Z6 FMultiplierCa2Mod.vo
+L0 31
+Z7 OV;L;10.1d;51
+r1
+31
+Z8 o-work work -O0
+Z9 nmultiplier@ca2
+!i10b 1
+Z10 !s100 zz_o<4DC`5oz`hoAnXYd:3
+!s85 0
+Z11 !s108 1761779126.138000
+Z12 !s107 MultiplierCa2Mod.vo|
+Z13 !s90 -work|work|MultiplierCa2Mod.vo|
+!s101 -O0
+vmultiplierCa2_vlg_check_tst
+!i10b 1
+!s100 mThVGMXK?2WVXb>DoKQo40
+IaYl_L^]z4C01YgVhMYIFA2
+VYlh5:Co=QCbP_b8NT5]GD3
+R3
+Z14 w1761779122
+Z15 8MultiplierCa2Mod.vt
+Z16 FMultiplierCa2Mod.vt
+L0 67
+R7
+r1
+!s85 0
+31
+Z17 !s108 1761779126.220000
+Z18 !s107 MultiplierCa2Mod.vt|
+Z19 !s90 -work|work|MultiplierCa2Mod.vt|
+!s101 -O0
+R8
+nmultiplier@ca2_vlg_check_tst
+vmultiplierCa2_vlg_sample_tst
+!i10b 1
+!s100 U^X1`h4Fho3U0FFKoTVQT0
+IQ4Pzn7?9Bf3UOSAkg?2SB2
+V8Q@J>E@kA6GJ6;TdkY=DU1
+R3
+R14
+R15
+R16
+L0 29
+R7
+r1
+!s85 0
+31
+R17
+R18
+R19
+!s101 -O0
+R8
+nmultiplier@ca2_vlg_sample_tst
+vmultiplierCa2_vlg_vec_tst
+!i10b 1
+!s100 NzGlSJ@N[<7z@1PL1c7jA2
+IcXHiBO^1>@:WKO0mmnOOf1
+Vd660=A9JgDQN_i>GDG72K0
+R3
+R14
+R15
+R16
+L0 351
+R7
+r1
+!s85 0
+31
+R17
+R18
+R19
+!s101 -O0
+R8
+nmultiplier@ca2_vlg_vec_tst

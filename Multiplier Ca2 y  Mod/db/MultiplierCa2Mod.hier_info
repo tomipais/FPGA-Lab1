@@ -1,0 +1,39 @@
+|MultiplierCa2
+a0 => Mux0.IN17
+a0 => Mux1.IN17
+a0 => Mux2.IN17
+a0 => Mux3.IN4
+a0 => Mux4.IN17
+a0 => Mux5.IN17
+a0 => Mux6.IN17
+a0 => Mux7.IN4
+a1 => Mux0.IN16
+a1 => Mux1.IN16
+a1 => Mux2.IN16
+a1 => Mux4.IN16
+a1 => Mux5.IN16
+a1 => Mux6.IN16
+b0 => Mux0.IN19
+b0 => Mux1.IN19
+b0 => Mux2.IN19
+b0 => Mux3.IN5
+b0 => Mux4.IN19
+b0 => Mux5.IN19
+b0 => Mux6.IN19
+b0 => Mux7.IN5
+b1 => Mux0.IN18
+b1 => Mux1.IN18
+b1 => Mux2.IN18
+b1 => Mux4.IN18
+b1 => Mux5.IN18
+b1 => Mux6.IN18
+r0s <= Mux7.DB_MAX_OUTPUT_PORT_TYPE
+r1s <= Mux6.DB_MAX_OUTPUT_PORT_TYPE
+r2s <= Mux5.DB_MAX_OUTPUT_PORT_TYPE
+r3s <= Mux4.DB_MAX_OUTPUT_PORT_TYPE
+r0u <= Mux3.DB_MAX_OUTPUT_PORT_TYPE
+r1u <= Mux2.DB_MAX_OUTPUT_PORT_TYPE
+r2u <= Mux1.DB_MAX_OUTPUT_PORT_TYPE
+r3u <= Mux0.DB_MAX_OUTPUT_PORT_TYPE
+
+

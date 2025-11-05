@@ -1,0 +1,467 @@
+// Copyright (C) 1991-2013 Altera Corporation
+// Your use of Altera Corporation's design tools, logic functions 
+// and other software and tools, and its AMPP partner logic 
+// functions, and any output files from any of the foregoing 
+// (including device programming or simulation files), and any 
+// associated documentation or information are expressly subject 
+// to the terms and conditions of the Altera Program License 
+// Subscription Agreement, Altera MegaCore Function License 
+// Agreement, or other applicable license agreement, including, 
+// without limitation, that your use is for the sole purpose of 
+// programming logic devices manufactured by Altera and sold by 
+// Altera or its authorized distributors.  Please refer to the 
+// applicable agreement for further details.
+
+// *****************************************************************************
+// This file contains a Verilog test bench with test vectors .The test vectors  
+// are exported from a vector file in the Quartus Waveform Editor and apply to  
+// the top level entity of the current Quartus project .The user can use this   
+// testbench to simulate his design using a third-party simulation tool .       
+// *****************************************************************************
+// Generated on "10/29/2025 20:05:22"
+                                                                        
+// Verilog Self-Checking Test Bench (with test vectors) for design :    multiplierCa2
+// 
+// Simulation tool : 3rd Party
+// 
+
+`timescale 1 ps/ 1 ps
+module multiplierCa2_vlg_sample_tst(
+	a0,
+	a1,
+	b0,
+	b1,
+	CLK,
+	s,
+	sampler_tx
+);
+input  a0;
+input  a1;
+input  b0;
+input  b1;
+input  CLK;
+input  s;
+output sampler_tx;
+
+reg sample;
+time current_time;
+always @(a0 or a1 or b0 or b1 or CLK or s)
+                                                                                
+begin                                                 
+ if ($realtime > 0)                                   
+ begin                                                
+	if ($realtime == 0 || $realtime != current_time)  
+	begin									          
+		if (sample === 1'bx)                          
+			sample = 0;                               
+		else                                          
+			sample = ~sample;                         
+	end										          
+	current_time = $realtime;					      
+ end                                                  
+end                                                   
+
+assign sampler_tx = sample;
+endmodule
+
+module multiplierCa2_vlg_check_tst (
+	r0s,
+	r0u,
+	r1s,
+	r1u,
+	r2s,
+	r2u,
+	r3s,
+	r3u,
+	sampler_rx
+);
+input  r0s;
+input  r0u;
+input  r1s;
+input  r1u;
+input  r2s;
+input  r2u;
+input  r3s;
+input  r3u;
+input sampler_rx;
+
+reg  r0s_expected;
+reg  r0u_expected;
+reg  r1s_expected;
+reg  r1u_expected;
+reg  r2s_expected;
+reg  r2u_expected;
+reg  r3s_expected;
+reg  r3u_expected;
+
+reg  r0s_prev;
+reg  r0u_prev;
+reg  r1s_prev;
+reg  r1u_prev;
+reg  r2s_prev;
+reg  r2u_prev;
+reg  r3s_prev;
+reg  r3u_prev;
+
+reg  r0s_expected_prev;
+reg  r0u_expected_prev;
+reg  r1s_expected_prev;
+reg  r1u_expected_prev;
+reg  r2s_expected_prev;
+reg  r2u_expected_prev;
+reg  r3s_expected_prev;
+reg  r3u_expected_prev;
+
+reg  last_r0s_exp;
+reg  last_r0u_exp;
+reg  last_r1s_exp;
+reg  last_r1u_exp;
+reg  last_r2s_exp;
+reg  last_r2u_exp;
+reg  last_r3s_exp;
+reg  last_r3u_exp;
+
+reg trigger;
+
+integer i;
+integer nummismatches;
+
+reg [1:8] on_first_change ;
+
+
+initial
+begin
+trigger = 0;
+i = 0;
+nummismatches = 0;
+on_first_change = 8'b1;
+end
+
+// update real /o prevs
+
+always @(trigger)
+begin
+	r0s_prev = r0s;
+	r0u_prev = r0u;
+	r1s_prev = r1s;
+	r1u_prev = r1u;
+	r2s_prev = r2s;
+	r2u_prev = r2u;
+	r3s_prev = r3s;
+	r3u_prev = r3u;
+end
+
+// update expected /o prevs
+
+always @(trigger)
+begin
+	r0s_expected_prev = r0s_expected;
+	r0u_expected_prev = r0u_expected;
+	r1s_expected_prev = r1s_expected;
+	r1u_expected_prev = r1u_expected;
+	r2s_expected_prev = r2s_expected;
+	r2u_expected_prev = r2u_expected;
+	r3s_expected_prev = r3s_expected;
+	r3u_expected_prev = r3u_expected;
+end
+
+
+
+// expected r3s
+initial
+begin
+	r3s_expected = 1'bX;
+end 
+
+// expected r2s
+initial
+begin
+	r2s_expected = 1'bX;
+end 
+
+// expected r1s
+initial
+begin
+	r1s_expected = 1'bX;
+end 
+
+// expected r0s
+initial
+begin
+	r0s_expected = 1'bX;
+end 
+
+// expected r3u
+initial
+begin
+	r3u_expected = 1'bX;
+end 
+
+// expected r2u
+initial
+begin
+	r2u_expected = 1'bX;
+end 
+
+// expected r1u
+initial
+begin
+	r1u_expected = 1'bX;
+end 
+
+// expected r0u
+initial
+begin
+	r0u_expected = 1'bX;
+end 
+// generate trigger
+always @(r0s_expected or r0s or r0u_expected or r0u or r1s_expected or r1s or r1u_expected or r1u or r2s_expected or r2s or r2u_expected or r2u or r3s_expected or r3s or r3u_expected or r3u)
+begin
+	trigger <= ~trigger;
+end
+
+always @(posedge sampler_rx or negedge sampler_rx)
+begin
+`ifdef debug_tbench
+	$display("Scanning pattern %d @time = %t",i,$realtime );
+	i = i + 1;
+	$display("| expected r0s = %b | expected r0u = %b | expected r1s = %b | expected r1u = %b | expected r2s = %b | expected r2u = %b | expected r3s = %b | expected r3u = %b | ",r0s_expected_prev,r0u_expected_prev,r1s_expected_prev,r1u_expected_prev,r2s_expected_prev,r2u_expected_prev,r3s_expected_prev,r3u_expected_prev);
+	$display("| real r0s = %b | real r0u = %b | real r1s = %b | real r1u = %b | real r2s = %b | real r2u = %b | real r3s = %b | real r3u = %b | ",r0s_prev,r0u_prev,r1s_prev,r1u_prev,r2s_prev,r2u_prev,r3s_prev,r3u_prev);
+`endif
+	if (
+		( r0s_expected_prev !== 1'bx ) && ( r0s_prev !== r0s_expected_prev )
+		&& ((r0s_expected_prev !== last_r0s_exp) ||
+			on_first_change[1])
+	)
+	begin
+		$display ("ERROR! Vector Mismatch for output port r0s :: @time = %t",  $realtime);
+		$display ("     Expected value = %b", r0s_expected_prev);
+		$display ("     Real value = %b", r0s_prev);
+		nummismatches = nummismatches + 1;
+		on_first_change[1] = 1'b0;
+		last_r0s_exp = r0s_expected_prev;
+	end
+	if (
+		( r0u_expected_prev !== 1'bx ) && ( r0u_prev !== r0u_expected_prev )
+		&& ((r0u_expected_prev !== last_r0u_exp) ||
+			on_first_change[2])
+	)
+	begin
+		$display ("ERROR! Vector Mismatch for output port r0u :: @time = %t",  $realtime);
+		$display ("     Expected value = %b", r0u_expected_prev);
+		$display ("     Real value = %b", r0u_prev);
+		nummismatches = nummismatches + 1;
+		on_first_change[2] = 1'b0;
+		last_r0u_exp = r0u_expected_prev;
+	end
+	if (
+		( r1s_expected_prev !== 1'bx ) && ( r1s_prev !== r1s_expected_prev )
+		&& ((r1s_expected_prev !== last_r1s_exp) ||
+			on_first_change[3])
+	)
+	begin
+		$display ("ERROR! Vector Mismatch for output port r1s :: @time = %t",  $realtime);
+		$display ("     Expected value = %b", r1s_expected_prev);
+		$display ("     Real value = %b", r1s_prev);
+		nummismatches = nummismatches + 1;
+		on_first_change[3] = 1'b0;
+		last_r1s_exp = r1s_expected_prev;
+	end
+	if (
+		( r1u_expected_prev !== 1'bx ) && ( r1u_prev !== r1u_expected_prev )
+		&& ((r1u_expected_prev !== last_r1u_exp) ||
+			on_first_change[4])
+	)
+	begin
+		$display ("ERROR! Vector Mismatch for output port r1u :: @time = %t",  $realtime);
+		$display ("     Expected value = %b", r1u_expected_prev);
+		$display ("     Real value = %b", r1u_prev);
+		nummismatches = nummismatches + 1;
+		on_first_change[4] = 1'b0;
+		last_r1u_exp = r1u_expected_prev;
+	end
+	if (
+		( r2s_expected_prev !== 1'bx ) && ( r2s_prev !== r2s_expected_prev )
+		&& ((r2s_expected_prev !== last_r2s_exp) ||
+			on_first_change[5])
+	)
+	begin
+		$display ("ERROR! Vector Mismatch for output port r2s :: @time = %t",  $realtime);
+		$display ("     Expected value = %b", r2s_expected_prev);
+		$display ("     Real value = %b", r2s_prev);
+		nummismatches = nummismatches + 1;
+		on_first_change[5] = 1'b0;
+		last_r2s_exp = r2s_expected_prev;
+	end
+	if (
+		( r2u_expected_prev !== 1'bx ) && ( r2u_prev !== r2u_expected_prev )
+		&& ((r2u_expected_prev !== last_r2u_exp) ||
+			on_first_change[6])
+	)
+	begin
+		$display ("ERROR! Vector Mismatch for output port r2u :: @time = %t",  $realtime);
+		$display ("     Expected value = %b", r2u_expected_prev);
+		$display ("     Real value = %b", r2u_prev);
+		nummismatches = nummismatches + 1;
+		on_first_change[6] = 1'b0;
+		last_r2u_exp = r2u_expected_prev;
+	end
+	if (
+		( r3s_expected_prev !== 1'bx ) && ( r3s_prev !== r3s_expected_prev )
+		&& ((r3s_expected_prev !== last_r3s_exp) ||
+			on_first_change[7])
+	)
+	begin
+		$display ("ERROR! Vector Mismatch for output port r3s :: @time = %t",  $realtime);
+		$display ("     Expected value = %b", r3s_expected_prev);
+		$display ("     Real value = %b", r3s_prev);
+		nummismatches = nummismatches + 1;
+		on_first_change[7] = 1'b0;
+		last_r3s_exp = r3s_expected_prev;
+	end
+	if (
+		( r3u_expected_prev !== 1'bx ) && ( r3u_prev !== r3u_expected_prev )
+		&& ((r3u_expected_prev !== last_r3u_exp) ||
+			on_first_change[8])
+	)
+	begin
+		$display ("ERROR! Vector Mismatch for output port r3u :: @time = %t",  $realtime);
+		$display ("     Expected value = %b", r3u_expected_prev);
+		$display ("     Real value = %b", r3u_prev);
+		nummismatches = nummismatches + 1;
+		on_first_change[8] = 1'b0;
+		last_r3u_exp = r3u_expected_prev;
+	end
+
+	trigger <= ~trigger;
+end
+initial 
+
+begin 
+$timeformat(-12,3," ps",6);
+#1000000;
+if (nummismatches > 0)
+	$display ("%d mismatched vectors : Simulation failed !",nummismatches);
+else
+	$display ("Simulation passed !");
+$finish;
+end 
+endmodule
+
+module multiplierCa2_vlg_vec_tst();
+// constants                                           
+// general purpose registers
+reg a0;
+reg a1;
+reg b0;
+reg b1;
+reg CLK;
+reg s;
+// wires                                               
+wire r0s;
+wire r0u;
+wire r1s;
+wire r1u;
+wire r2s;
+wire r2u;
+wire r3s;
+wire r3u;
+
+wire sampler;                             
+
+// assign statements (if any)                          
+multiplierCa2 i1 (
+// port map - connection between master ports and signals/registers   
+	.a0(a0),
+	.a1(a1),
+	.b0(b0),
+	.b1(b1),
+	.CLK(CLK),
+	.r0s(r0s),
+	.r0u(r0u),
+	.r1s(r1s),
+	.r1u(r1u),
+	.r2s(r2s),
+	.r2u(r2u),
+	.r3s(r3s),
+	.r3u(r3u),
+	.s(s)
+);
+
+// a1
+initial
+begin
+	a1 = 1'b0;
+	a1 = #320000 1'b1;
+	a1 = #320000 1'b0;
+end 
+
+// a0
+initial
+begin
+	a0 = 1'b0;
+	a0 = #160000 1'b1;
+	a0 = #160000 1'b0;
+	a0 = #160000 1'b1;
+	a0 = #160000 1'b0;
+end 
+
+// b1
+initial
+begin
+	b1 = 1'b0;
+	b1 = #80000 1'b1;
+	b1 = #80000 1'b0;
+	b1 = #80000 1'b1;
+	b1 = #80000 1'b0;
+	b1 = #80000 1'b1;
+	b1 = #80000 1'b0;
+	b1 = #80000 1'b1;
+	b1 = #80000 1'b0;
+end 
+
+// b0
+initial
+begin
+	b0 = 1'b0;
+	b0 = #40000 1'b1;
+	b0 = #40000 1'b0;
+	b0 = #40000 1'b1;
+	b0 = #40000 1'b0;
+	b0 = #40000 1'b1;
+	b0 = #40000 1'b0;
+	b0 = #40000 1'b1;
+	b0 = #40000 1'b0;
+	b0 = #40000 1'b1;
+	b0 = #40000 1'b0;
+	b0 = #40000 1'b1;
+	b0 = #40000 1'b0;
+	b0 = #40000 1'b1;
+	b0 = #40000 1'b0;
+	b0 = #40000 1'b1;
+	b0 = #40000 1'b0;
+end 
+
+multiplierCa2_vlg_sample_tst tb_sample (
+	.a0(a0),
+	.a1(a1),
+	.b0(b0),
+	.b1(b1),
+	.CLK(CLK),
+	.s(s),
+	.sampler_tx(sampler)
+);
+
+multiplierCa2_vlg_check_tst tb_out(
+	.r0s(r0s),
+	.r0u(r0u),
+	.r1s(r1s),
+	.r1u(r1u),
+	.r2s(r2s),
+	.r2u(r2u),
+	.r3s(r3s),
+	.r3u(r3u),
+	.sampler_rx(sampler)
+);
+endmodule
+

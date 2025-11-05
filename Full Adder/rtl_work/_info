@@ -1,0 +1,75 @@
+m255
+K3
+13
+cModel Technology
+Z0 dC:\altera\Proyectos
+Elab1top
+Z1 w1760986555
+Z2 DPx3 std 6 textio 0 22 5>J:;AW>W0[[dW0I6EN1Q0
+Z3 DPx4 ieee 14 std_logic_1164 0 22 5=aWaoGZSMWIcH0i^f`XF1
+Z4 dC:\altera\Proyectos
+Z5 8C:/altera/Proyectos/LAB1top.vhd
+Z6 FC:/altera/Proyectos/LAB1top.vhd
+l0
+L4
+V3Mi46MEmKb2lQEg>9zS951
+Z7 OV;C;10.1d;51
+31
+Z8 !s108 1761065586.179000
+Z9 !s90 -reportprogress|300|-93|-work|work|C:/altera/Proyectos/LAB1top.vhd|
+Z10 !s107 C:/altera/Proyectos/LAB1top.vhd|
+Z11 o-93 -work work -O0
+Z12 tExplicit 1
+!s100 So5Mk3mXUIU1hm8GK6^W02
+!i10b 1
+Afulladder
+R2
+R3
+DEx4 work 7 lab1top 0 22 3Mi46MEmKb2lQEg>9zS951
+l16
+L11
+V4aDo74Pd8zPTY7UAW1iSO2
+R7
+31
+R8
+R9
+R10
+R11
+R12
+!s100 98M;GY`MU1?kil5A4876e0
+!i10b 1
+Etestbench
+Z13 w1760990634
+R2
+R3
+R4
+Z14 8C:/altera/Proyectos/testbench.vhd
+Z15 FC:/altera/Proyectos/testbench.vhd
+l0
+L4
+VKbaQRl8X@KfSF=A7:icC=2
+!s100 9zjzSUNT`2@ek=_0Im]RE3
+R7
+31
+!i10b 1
+Z16 !s108 1761065586.287000
+Z17 !s90 -reportprogress|300|-93|-work|work|C:/altera/Proyectos/testbench.vhd|
+Z18 !s107 C:/altera/Proyectos/testbench.vhd|
+R11
+R12
+Atest
+R2
+R3
+DEx4 work 9 testbench 0 22 KbaQRl8X@KfSF=A7:icC=2
+l29
+L7
+V=:V<eho[9j[lhXak18gki1
+!s100 PM>0SW4`>3jI]oSbO4:Y?1
+R7
+31
+!i10b 1
+R16
+R17
+R18
+R11
+R12

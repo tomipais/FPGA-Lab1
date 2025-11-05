@@ -1,0 +1,107 @@
+|multiplierschem
+a1 => SYNTHESIZED_WIRE_43.DATAIN
+a0 => SYNTHESIZED_WIRE_41.DATAIN
+b1 => SYNTHESIZED_WIRE_45.DATAIN
+b0 => SYNTHESIZED_WIRE_44.DATAIN
+CLK => r0~reg0.CLK
+CLK => r1~reg0.CLK
+CLK => r2~reg0.CLK
+CLK => r3~reg0.CLK
+CLK => SYNTHESIZED_WIRE_41.CLK
+CLK => SYNTHESIZED_WIRE_43.CLK
+CLK => SYNTHESIZED_WIRE_44.CLK
+CLK => SYNTHESIZED_WIRE_45.CLK
+alim => r0~reg0.PRESET
+r0 <= r0~reg0.DB_MAX_OUTPUT_PORT_TYPE
+c0 <= lab1top:b2v_inst11.s
+c1 <= lab1top:b2v_inst14.s
+c2 <= lab1top:b2v_inst18.s
+r3 <= r3~reg0.DB_MAX_OUTPUT_PORT_TYPE
+r2 <= r2~reg0.DB_MAX_OUTPUT_PORT_TYPE
+r1 <= r1~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|multiplierschem|LAB1top:b2v_inst
+A => and2.IN0
+A => and3.IN0
+A => s.IN1
+B => eor.IN0
+B => and1.IN0
+B => and2.IN1
+CIN => eor.IN1
+CIN => and1.IN1
+CIN => and3.IN1
+COUT <= COUT.DB_MAX_OUTPUT_PORT_TYPE
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|multiplierschem|LAB1top:b2v_inst11
+A => and2.IN0
+A => and3.IN0
+A => s.IN1
+B => eor.IN0
+B => and1.IN0
+B => and2.IN1
+CIN => eor.IN1
+CIN => and1.IN1
+CIN => and3.IN1
+COUT <= COUT.DB_MAX_OUTPUT_PORT_TYPE
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|multiplierschem|LAB1top:b2v_inst14
+A => and2.IN0
+A => and3.IN0
+A => s.IN1
+B => eor.IN0
+B => and1.IN0
+B => and2.IN1
+CIN => eor.IN1
+CIN => and1.IN1
+CIN => and3.IN1
+COUT <= COUT.DB_MAX_OUTPUT_PORT_TYPE
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|multiplierschem|LAB1top:b2v_inst16
+A => and2.IN0
+A => and3.IN0
+A => s.IN1
+B => eor.IN0
+B => and1.IN0
+B => and2.IN1
+CIN => eor.IN1
+CIN => and1.IN1
+CIN => and3.IN1
+COUT <= COUT.DB_MAX_OUTPUT_PORT_TYPE
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|multiplierschem|LAB1top:b2v_inst17
+A => and2.IN0
+A => and3.IN0
+A => s.IN1
+B => eor.IN0
+B => and1.IN0
+B => and2.IN1
+CIN => eor.IN1
+CIN => and1.IN1
+CIN => and3.IN1
+COUT <= COUT.DB_MAX_OUTPUT_PORT_TYPE
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|multiplierschem|LAB1top:b2v_inst18
+A => and2.IN0
+A => and3.IN0
+A => s.IN1
+B => eor.IN0
+B => and1.IN0
+B => and2.IN1
+CIN => eor.IN1
+CIN => and1.IN1
+CIN => and3.IN1
+COUT <= COUT.DB_MAX_OUTPUT_PORT_TYPE
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+
+

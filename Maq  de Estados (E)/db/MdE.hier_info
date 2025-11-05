@@ -1,0 +1,34 @@
+|MdE
+reset => reg_fstate.Est1.OUTPUTSELECT
+reset => reg_fstate.Est2.OUTPUTSELECT
+reset => reg_fstate.Est3.OUTPUTSELECT
+reset => reg_fstate.Est4.OUTPUTSELECT
+reset => reg_fstate.Est1B.OUTPUTSELECT
+reset => reg_fstate.Est5.OUTPUTSELECT
+reset => reg_fstate.Est6.OUTPUTSELECT
+reset => reg_fstate.Est7.OUTPUTSELECT
+reset => A.OUTPUTSELECT
+reset => B.OUTPUTSELECT
+reset => C.OUTPUTSELECT
+reset => D.OUTPUTSELECT
+clock => fstate~1.DATAIN
+X => Selector1.IN3
+X => Selector2.IN4
+X => Selector3.IN3
+X => Selector4.IN3
+X => Selector5.IN3
+X => Selector6.IN3
+X => Selector2.IN1
+X => Selector3.IN1
+X => Selector4.IN1
+X => Selector5.IN1
+X => Selector6.IN1
+X => Selector7.IN1
+X => Selector1.IN1
+X => Selector7.IN2
+A <= A.DB_MAX_OUTPUT_PORT_TYPE
+B <= B.DB_MAX_OUTPUT_PORT_TYPE
+C <= C.DB_MAX_OUTPUT_PORT_TYPE
+D <= D.DB_MAX_OUTPUT_PORT_TYPE
+
+

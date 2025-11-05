@@ -1,0 +1,81 @@
+m255
+K3
+13
+cModel Technology
+Z0 dC:\altera\caca\Multiplier\simulation\qsim
+vmultiplier
+Z1 IV^Kz1om7S8=g;P7B7E8Cj2
+Z2 VPZV5ONMDYd:i?Scc1=ULQ2
+Z3 dC:\altera\caca\Multiplier\simulation\qsim
+Z4 w1761179356
+Z5 8multiplier.vo
+Z6 Fmultiplier.vo
+L0 31
+Z7 OV;L;10.1d;51
+r1
+31
+Z8 !s90 -work|work|multiplier.vo|
+Z9 o-work work -O0
+!i10b 1
+Z10 !s100 YiW`??]nH2ik=JHUF^UhY3
+!s85 0
+Z11 !s108 1761179356.893000
+Z12 !s107 multiplier.vo|
+!s101 -O0
+vmultiplier_vlg_check_tst
+!i10b 1
+Z13 !s100 LJlJSOj3D6=eFR@[84jJ@2
+Z14 I]^o@<Ff`N?TW>?LbSgDHB3
+Z15 VM5T7EG_MFG>LY0ii:SIe31
+R3
+Z16 w1761179355
+Z17 8multiplier.vt
+Z18 Fmultiplier.vt
+L0 63
+R7
+r1
+!s85 0
+31
+Z19 !s108 1761179356.976000
+Z20 !s107 multiplier.vt|
+Z21 !s90 -work|work|multiplier.vt|
+!s101 -O0
+R9
+vmultiplier_vlg_sample_tst
+!i10b 1
+Z22 !s100 bJ^:@b2f33jJb2RZjT^1b3
+Z23 IMP1Fk<UTmESb4Z8cR4FF52
+Z24 V[850fJnSTW133eTK8=]B31
+R3
+R16
+R17
+R18
+L0 29
+R7
+r1
+!s85 0
+31
+R19
+R20
+R21
+!s101 -O0
+R9
+vmultiplier_vlg_vec_tst
+!i10b 1
+Z25 !s100 fa9^0K<]U?zhc>F1XEAl91
+Z26 Iaa5g>CM]WIKoaYzokf<Cl0
+Z27 V2;[nQAL>5:S>7m<1n;=d31
+R3
+R16
+R17
+R18
+Z28 L0 239
+R7
+r1
+!s85 0
+31
+R19
+R20
+R21
+!s101 -O0
+R9

@@ -1,0 +1,11 @@
+
+State Machine - |MdE|fstate
+Name fstate.Est7 fstate.Est6 fstate.Est5 fstate.Est1B fstate.Est4 fstate.Est3 fstate.Est2 fstate.Est1 
+fstate.Est1 0 0 0 0 0 0 0 0 
+fstate.Est2 0 0 0 0 0 0 1 1 
+fstate.Est3 0 0 0 0 0 1 0 1 
+fstate.Est4 0 0 0 0 1 0 0 1 
+fstate.Est1B 0 0 0 1 0 0 0 1 
+fstate.Est5 0 0 1 0 0 0 0 1 
+fstate.Est6 0 1 0 0 0 0 0 1 
+fstate.Est7 1 0 0 0 0 0 0 1 
